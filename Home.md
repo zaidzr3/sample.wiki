@@ -17,35 +17,34 @@ SkinLens is a web based application that has highly trained deep-learning models
 # Team Members
 <table style="width:100%; border-collapse: collapse;">
   <tr>
-    <td align="center" valign="center" style="padding: 10px;">
+    <td align="center" valign="center" style="padding: 10px; background-color: transparent;">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Zaid.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Mohammad Zaid<br>(<a href="mailto:zm95588np@pace.edu">zm95588n@pace.edu </a>)(<a href="mailto:zaidakhtar313@gmail.com">zaidakhtar@gmail.com</a>)<br />Team Leader/Developer<br>
     </td> 
-    <td align="center" valign="center" style="padding: 10px;">
+    <td align="center" valign="center" style="padding: 10px; background-color: transparent;">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Lesley.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Zhuowen Yan<br>(<a href="mailto:zy05602n@pace.edu">zy05602n@pace.edu</a>)(<a href="mailto:lesleyyan19@gmail.com">lesleyyan19@gmail.com</a>)<br />Scrum Master/Developer<br>
     </td>
-    <td align="center" valign="center" style="padding: 10px;">
+    <td align="center" valign="center" style="padding: 10px; background-color: transparent;">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Pujitha.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Naganjali Pujitha<br>(<a href="mailto:nk26971n@pace.edu">nk26971n@pace.edu</a>)(<a href="mailto:Pujitha.k7891@gmail.com">Pujitha.k7891@gmail.com</a>)<br />DBA/Developer<br>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="center" style="padding: 10px;">
+    <td align="center" valign="center" style="padding: 10px; background-color: transparent;">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Tanzil.jpeg" width="200" height="250" style="object-fit: cover;">
       <br />Mohammed Tanzil<br>(<a href="mailto:tm78458n@pace.edu">tm78458n@pace.edu </a>)(<a href="mailto:tanzilbilal629@gmail.com">tanzilbilal629@gmail.com</a>)<br />Developer/Tester<br>
     </td>
-    <td align="center" valign="center" style="padding: 10px;">
+    <td align="center" valign="center" style="padding: 10px; background-color: transparent;">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Bangling.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Bangling Yin<br />(<a href="mailto:by16496n@pace.edu">by16496n@pace.edu</a>)(<a href="mailto:banglingyin908@gmail.com">banglingyin908@gmail.com</a>)<br />Developer<br>
     </td>
-    <td align="center" valign="center" style="padding: 10px;">
+    <td align="center" valign="center" style="padding: 10px; background-color: transparent;">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Abhi.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Abhikumar Patel<br>(<a href="ap18496n@pace.edu">ap18496n@pace.edu</a>)(<a href="Abhipatel9066@gmail.com">Abhipatel9066@gmail.com</a>)<br />Developer/Tester<br>
     </td> 
   </tr>
 </table>
-
 
 ***
 
