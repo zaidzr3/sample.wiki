@@ -40,7 +40,7 @@ SkinLens is a web based application that has highly trained deep-learning models
       <br />Bangling Yin<br />(<a href="mailto:by16496n@pace.edu">by16496n@pace.edu</a>)(<a href="mailto:banglingyin908@gmail.com">banglingyin908@gmail.com</a>)<br />Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Abhi.jpg" width="200" height="2500" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Abhi.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Abhikumar Patel<br>(<a href="ap18496n@pace.edu">ap18496n@pace.edu</a>)(<a href="Abhipatel9066@gmail.com">Abhipatel9066@gmail.com</a>)<br />Developer/Tester<br>
     </td> 
   </tr>
