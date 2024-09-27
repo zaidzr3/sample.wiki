@@ -123,29 +123,29 @@ SkinLens is a web based application that has highly trained deep-learning models
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/slack.jpg" height="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/slack.jpg" height="120" width="120"/>
       <br />Slack
     </td> 
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/vscode.jpg" title="VSCode" alt="VSCode" width="120" height="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/vscode.jpg" title="VSCode" alt="VSCode" width="120" height="120" width="120"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/hoppscotch.jpg" title="VSCode" alt="VSCode" width="120" height="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/hoppscotch.jpg" title="VSCode" alt="VSCode" width="120" height="120" width="120"/>
       <br />Hoppscotch
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/jira.jpg" title="VSCode" alt="VSCode" width="120" height="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/jira.jpg" title="VSCode" alt="VSCode" width="120" height="120" width="120"/>
       <br />Jira
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/docker.jpg" title="Docker" alt="Docker" width="120" height="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/docker.jpg" title="Docker" alt="Docker" width="120" height="120" width="120"/>
       <br />Docker
     </td>
   </tr>
   <tr>
   <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/googlecolab.jpg" title="Docker" alt="Docker" width="120" height="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/googlecolab.jpg" title="Docker" alt="Docker" width="120" height="120"width="120"/>
       <br />GoogleColab
     </td>
   </tr>
