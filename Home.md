@@ -145,7 +145,7 @@ SkinLens is a web based application that has highly trained deep-learning models
   </tr>
   <tr>
   <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/googlecolab.jpg" title="Docker" alt="Docker" width="120" height="120"width="120"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/googlecolab.jpg" title="Docker" alt="Docker" width="120" height="120" width="120"/>
       <br />GoogleColab
     </td>
   </tr>
@@ -159,7 +159,7 @@ SkinLens is a web based application that has highly trained deep-learning models
 
 ### Sprint 0
 
-1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=vf20x-3WGjs&t=3s) | [Click here to download mp4 File]()
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=vf20x-3WGjs&t=3s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation%20video.mp4)
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pdf)
 <br />1b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pptx)
 <br />
